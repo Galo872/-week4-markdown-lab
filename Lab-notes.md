@@ -8,6 +8,8 @@
 
 - Learned Markdown syntax
 
+- Did Teamwork
+
 **Bold text**
 
 *Italic text*
@@ -21,3 +23,9 @@
 2. Second step
 
 [Visit GitHub](https://github.com)
+
+### By Galo and Arben
+
+## Partner's Contribution
+- Added that we did teamwork
+- Added credit of our names
